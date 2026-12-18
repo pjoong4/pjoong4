@@ -4,11 +4,13 @@
   <img alt="Jeonghwan Park — Embedded Firmware, Hardware Control, Communication Interfaces" src="./assets/hero-scope-dark.svg" width="880" height="196" />
 </picture>
 
-<br />
+<p>
+  <a href="mailto:pjhdev25@gmail.com">
+    <img src="https://img.shields.io/badge/Email-pjhdev25%40gmail.com-1F6FEB?style=flat-square&logo=gmail&logoColor=white&labelColor=24292F" alt="Email: pjhdev25@gmail.com" />
+  </a>
+</p>
 
 경상국립대학교 **전기공학과** 전공 · **전기기사 · 정보처리기사** 보유, **KDT AI캠퍼스 온디바이스AI SW개발 1기** *(2026.07 – 2027.02 수료 예정)* 과정에 참여 중입니다. **STM32(Cortex-M) 기반 하드웨어 제어(모터 · 센서 · FSM)**와 **다중 보드 통신 인터페이스**에 집중하며, 데이터시트와 물리 신호 레벨에서 원인을 분석해 신뢰성 있는 펌웨어를 설계합니다.
-
-<sub><samp><b>Email:</b> <a href="mailto:pjhdev25@gmail.com">pjhdev25@gmail.com</a> &nbsp;·&nbsp; Seoul, South Korea</samp></sub>
 
 ## Featured Projects
 
