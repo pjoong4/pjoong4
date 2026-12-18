@@ -51,12 +51,12 @@
         Jeonghwan Park<tspan dx="10" font-size="16.5" font-weight="500" fill="#8B949E" letter-spacing="0">박정환</tspan>
       </text>
 
-      <text x="0" y="123" class="o-sans" font-size="14" font-weight="400" fill="#C9D1D9">
-        Embedded Firmware  ·  STM32  ·  Hardware Control
+      <text x="0" y="123" class="o-sans" font-size="13.6" font-weight="400" fill="#C9D1D9">
+        Embedded Firmware  ·  Hardware Control  ·  Comm Interfaces
       </text>
 
-      <text x="0" y="150" class="o-sans" font-size="12.4" font-weight="400" fill="#8B949E">
-        Electrical Engineering  ·  전기기사 · 정보처리기사
+      <text x="0" y="151" class="o-mono" font-size="11.8" font-weight="500" fill="#8B949E">
+        C/C++  ·  STM32  ·  PWM  ·  UART · I2C · SPI
       </text>
     </g>
 
@@ -105,7 +105,7 @@
       </g>
 
       <!-- Whisper-Quiet Bottom Spec -->
-      <text x="856" y="176" text-anchor="end" class="o-mono" font-size="9.5" fill="#6E7681">TIM · UART · I2C · FSM</text>
+      <text x="856" y="176" text-anchor="end" class="o-mono" font-size="9.5" fill="#6E7681">Cortex-M4 · Real-Time</text>
     </g>
   </g>
 
