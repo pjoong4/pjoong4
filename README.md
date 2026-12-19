@@ -39,13 +39,14 @@ Raspberry Pi TCP 서버와 연동되는 인터랙티브 게임 시스템에서 �
 **Hardware:** STM32F411 (NUCLEO-F411RE) · Arduino Uno · ESP-01 · HC-06 · SG90 Servo · 16×2 I2C LCD · RGB LED
 
 ## Other Projects
-
-- **[Project-Battery](https://github.com/pjoong4/Project-Battery)** *(2인 팀 · 데이터셋 · 모델 학습 담당)* — 폐건전지 4종(9V · AA · AAA · COIN) 학습 데이터셋 병합·클래스 통합 및 YOLOv8s 1~4차 반복 학습 구현 (`train-4` 검증 mAP50 0.744 / mAP50-95 0.639, 최고 mAP50 0.773) · <samp>Python · YOLOv8</samp>
 - **[care-robot](https://github.com/carebot-team/care-robot)** *(팀 프로젝트 진행 중 · HW · FW · ROS 2 / Gazebo 담당)* — TurtleBot3 Waffle 기반 돌봄 로봇의 전원 분배 결선·하드웨어 통합 및 STM32(`NUCLEO-F411RE`) 펌웨어(디스플레이 제외) 담당, AI 담당자의 RL World Model을 3D Gazebo Harmonic(`gazebo_world/`)에서 직접 학습·검증하고 결과를 피드백하는 ROS 2 제어 환경 구축 · <samp>C · C++ · Python · STM32 · ROS 2 · Gazebo</samp>
+- **[Project-Battery](https://github.com/pjoong4/Project-Battery)** *(2인 팀 · 데이터셋 · 모델 학습 담당)* — 폐건전지 4종(9V · AA · AAA · COIN) 학습 데이터셋 병합·클래스 통합 및 YOLOv8s 1~4차 반복 학습 구현 (`train-4` 검증 mAP50 0.744 / mAP50-95 0.639, 최고 mAP50 0.773) · <samp>Python · YOLOv8</samp>
+- **[Project-BuckConverter](https://github.com/pjoong4/Project-BuckConverter)** *(개인 프로젝트)* — `150 V` 출력 전압을 `100 V`로 강압하는 Buck 컨버터 설계 후, PSIM 시뮬레이션으로 정상 동작을 검증 <samp>MATLAB · PSIM</samp>
 
 ## Practice
 
 - **[LeetCode](https://github.com/pjoong4/LeetCode)** — C 언어 기반 자료구조 · 비트 연산(Bit Manipulation) 알고리즘 풀이
+
 
 ## Technical Stack
 
