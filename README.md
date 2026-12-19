@@ -45,7 +45,7 @@ Raspberry Pi TCP 서버와 연동되는 인터랙티브 게임 시스템에서 �
 
 ## Practice
 
-- **[LeetCode](https://github.com/pjoong4/LeetCode)** — C 언어 기반 자료구조 · 비트 연산(Bit Manipulation) 알고리즘 풀이 (23문제: Easy 20 · Medium 3)
+- **[LeetCode](https://github.com/pjoong4/LeetCode)** — C 언어 기반 자료구조 · 비트 연산(Bit Manipulation) 알고리즘 풀이
 
 ## Technical Stack
 
