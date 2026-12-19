@@ -41,7 +41,7 @@ Raspberry Pi TCP 서버와 연동되는 인터랙티브 게임 시스템에서 �
 ## Other Projects
 
 - **[Project-Battery](https://github.com/pjoong4/Project-Battery)** *(2인 팀 · 데이터셋 · 모델 학습 담당)* — 폐건전지 4종(9V · AA · AAA · COIN) 학습 데이터셋 병합·클래스 통합 및 YOLOv8s 1~4차 반복 학습 구현 (`train-4` 검증 mAP50 0.744 / mAP50-95 0.639, 최고 mAP50 0.773) · <samp>Python · YOLOv8</samp>
-- **[care-robot](https://github.com/carebot-team/care-robot)** *(팀 프로젝트 진행 중 · 월드모델 RL · 3D Gazebo 시뮬레이션 담당)* — 60D STORM v2 + TD-MPC2 월드모델 강화학습 파이프라인·`SafetyShield`·ROS 2 정책 노드(`rl_training/`) 및 3D Gazebo Harmonic 가정집 시뮬레이션·C++ LiDAR/A\* 낙상 대응 노드(`gazebo_world/`) 구현 · <samp>Python · C++ · ROS 2 · Gazebo · PyTorch · ONNX</samp>
+- **[care-robot](https://github.com/carebot-team/care-robot)** *(팀 프로젝트 진행 중 · HW · FW · ROS 2 / Gazebo 담당)* — TurtleBot3 Waffle 기반 돌봄 로봇의 전원 분배 결선·하드웨어 통합 및 STM32(`NUCLEO-F411RE`) 펌웨어(디스플레이 제외) 담당, AI 담당자의 RL World Model을 3D Gazebo Harmonic(`gazebo_world/`)에서 직접 학습·검증하고 결과를 피드백하는 ROS 2 제어 환경 구축 · <samp>C · C++ · Python · STM32 · ROS 2 · Gazebo</samp>
 
 ## Practice
 
@@ -50,9 +50,9 @@ Raspberry Pi TCP 서버와 연동되는 인터랙티브 게임 시스템에서 �
 ## Technical Stack
 
 - **Languages:** C · C++ · Python
-- **MCU & Hardware:** STM32 (F4 / Cortex-M4) · Arduino · SG90 Servo · HC-SR04 · 16×2 I2C LCD · RGB LED
+- **MCU & Hardware:** STM32 (F4 / Cortex-M4) · Arduino · TurtleBot3 Waffle · SG90 Servo · HC-SR04 · 16×2 I2C LCD · RGB LED
 - **Interfaces & Control:** TIM PWM · EXTI · GPIO · UART · I2C (HW / SW Bit-Banging) · ESP-01 Wi-Fi (AT/TCP) · Bluetooth (HC-06) · FSM
-- **Robotics, AI & Tools:** ROS 2 (Jazzy) · Gazebo Harmonic · PyTorch · YOLOv8 · ONNX · STM32CubeIDE · CMake · Git / GitHub
+- **Robotics, AI & Tools:** ROS 2 (Jazzy) · Gazebo Harmonic · YOLOv8 · STM32CubeIDE · CMake · Git / GitHub
 
 <br />
 
