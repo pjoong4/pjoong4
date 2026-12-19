@@ -52,8 +52,7 @@ Raspberry Pi TCP 서버와 연동되는 인터랙티브 게임 시스템에서 �
 - **Languages:** C · C++ · Python
 - **MCU:** STM32 (F4 / Cortex-M4) · Arduino · Raspberry Pi4
 - **Interfaces:** TIM PWM · EXTI · GPIO · UART · I2C (HW / SW Bit-Banging) · ESP-01 Wi-Fi (AT/TCP) · Bluetooth (HC-06)
-- **Tools:** STM32CubeIDE · CMake · Git / GitHub
-
+- **Tools:** VSCode · STM32CubeMX · CMake · Git / GitHub · PuTTY
 <br />
 
 <p align="center">
