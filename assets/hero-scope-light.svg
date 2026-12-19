@@ -56,7 +56,7 @@
       </text>
 
       <text x="0" y="151" class="o-mono" font-size="11.8" font-weight="500" fill="#57606A">
-        C/C++  ·  STM32  ·  PWM  ·  UART · I2C · SPI
+        C / C++  ·  STM32  ·  PWM  ·  EXTI  ·  UART  ·  I2C
       </text>
     </g>
 

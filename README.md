@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-scope-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-scope-light.svg" />
-  <img alt="Jeonghwan Park — Embedded Firmware, Hardware Control, Communication Interfaces" src="./assets/hero-scope-dark.svg" width="880" height="196" />
+  <img alt="Jeonghwan Park — Embedded Firmware, Hardware Control, Communication Interfaces" src="./assets/hero-scope-dark.svg" width="880" />
 </picture>
 
 <p>
@@ -10,54 +10,49 @@
   </a>
 </p>
 
-경상국립대학교 **전기공학과** 전공 · **전기기사 · 정보처리기사** 보유, **KDT AI캠퍼스 온디바이스AI SW개발 1기** *(2026.07 – 2027.02 수료 예정)* 과정에 참여 중입니다. **STM32(Cortex-M) 기반 하드웨어 제어(모터 · 센서 · FSM)**와 **다중 보드 통신 인터페이스**에 집중하며, 데이터시트와 물리 신호 레벨에서 원인을 분석해 신뢰성 있는 펌웨어를 설계합니다.
+경상국립대학교 **전기공학과** 전공 · **전기기사 · 정보처리기사** 보유, **KDT AI캠퍼스 온디바이스AI SW개발 1기**(2026.07 – 2027.02 수료 예정) 과정에 참여 중입니다. **STM32(Cortex-M) 기반 하드웨어 제어**(모터 · 센서 · FSM)와 **임베디드 통신 인터페이스** 구현에 집중하며, 데이터시트와 물리 신호 레벨에서 원인을 분석해 신뢰성 있는 펌웨어를 설계합니다.
 
 ## Featured Projects
 
-### [Project-ParkingLot — STM32F411 분산 스마트 주차 및 차단기 제어 펌웨어](https://github.com/pjoong4/Project-ParkingLot)
-> <samp>Embedded Firmware · Multi-MCU · Interlock FSM</samp> &nbsp;·&nbsp; <b>출입구 차단기 보드(plMachine) 펌웨어 담당 (4인 팀)</b>
+### [Project-ParkingLot — STM32F411 스마트 주차장 출입구 차단기 제어 펌웨어](https://github.com/pjoong4/Project-ParkingLot)
+> <samp>Embedded Firmware · STM32F411 · Interlock FSM</samp> &nbsp;·&nbsp; <b>출입구 차단기 보드(plMachine) 제어 펌웨어 담당 (4인 팀)</b>
 
-3개의 STM32 보드(`InfoMark`, `ParkingDetect`, `plMachine`)를 고속 UART로 연동한 분산 주차 관리 시스템에서 1차로 교행 사고를 방지하는 차단기 제어 펌웨어를 전담 구현했습니다.
+4인 팀 스마트 주차 관리 시스템에서 1차로 교행 사고를 방지하는 출입구 차단기 보드(`plMachine`)의 서보 제어 · 인터록 FSM · 센서 연동 펌웨어를 구현했습니다.
 
-- **PWM 액추에이터 & 인터록 FSM:** `STM32F411` `TIM4` PWM(`PB8`/`PB9`) 입·출차 이중 서보 제어 및 4채널 `HC-SR04` 초음파 센싱을 연동하고, 차량 진입 시 반대편 차단기를 강제 잠금·복귀하는 상호 인터록(Interlock) 상태 머신을 설계했습니다.
-- **초음파 간섭 해결 & 고속 통신 연동:** 다중 센서 동시 발사 간섭(Crosstalk) 오측정(`0cm`/`300cm`)을 데이터시트 기반으로 분석해 `20ms → 60ms` 순차 폴링으로 해소했으며, 보드 간 `Common GND`, `921600 bps` 고속 UART 및 `0xAA 0x55` 헤더 멀티플렉싱(`$PARK`/`$EVENT` + PCM 오디오) 연동에 참여했습니다.
+- **이중 서보 PWM & 상호 인터록 FSM:** STM32F411 `TIM4` PWM(`PB8`/`PB9`) 입·출차 이중 SG90 서보 제어와 경과 시간(`dt`) 기반 Non-blocking 등속 펄스 보간을 구현하고, 연속 다중 차량 통행 카운트(`s_lane_count`), 양방향 상호 인터록(Interlock), 15초 무감지 자동 영점 복구(Watchdog Auto-Zero) 상태 머신을 설계했습니다.
+- **초음파 간섭 해소 & 비상 제어:** 4채널 HC-SR04 초음파 센서의 동시 발사 간섭(Crosstalk) 오측정을 `HAL_GetTick` 기반 20ms → 60ms Non-blocking Round-Robin 순차 폴링과 연속 감지 디바운싱으로 해소했습니다. 또한 `PA10` `EXTI` 하드웨어 인터럽트 비상 수동 개폐(250ms 디바운싱 · 중복 카운트 방지 락), 2채널 RGB LED 경광등 제어, ARM GCC CMake CI 빌드 통합을 구현했습니다.
 
-<sub><b>Stack:</b> C · STM32 HAL · TIM PWM · UART (921600 bps) · I2C · I2S · Interlock FSM<br /><b>Platform:</b> 3× STM32F411 · HC-SR04 · Servo Motor · INMP441 · LM386 · 1602 LCD</sub>
-
-<br />
-
-### [Project-Mugunghwa — 다중 보드 연동 인터랙티브 IoT 제어 시스템](https://github.com/pjoong4/Project-Mugunghwa)
-> <samp>MCU Firmware · Wireless Comm · Multi-Board IoT</samp> &nbsp;·&nbsp; <b>STM32 · Arduino 펌웨어 담당 (2인 팀)</b>
-
-`Jetson`(관절 비전 관측) ↔ `Raspberry Pi`(TCP 서버 · 경기 제어 · MariaDB) ↔ `STM32`/`Arduino` 분산 IoT 시스템에서 현장 제어 및 원격 표시 펌웨어를 담당했습니다.
-
-- **다중 보드 액추에이터 · 표시 제어:** `STM32` 기반 인형 회전 모터, 시작/중지 하이브리드 버튼, LED · 현장 LCD 제어 펌웨어와 `Arduino` 기반 별도 위치 현황판 LCD 표시 펌웨어를 구현했습니다.
-- **무선 통신 프로토콜 동기화:** `ESP-01` Wi-Fi TCP 클라이언트 패킷 파싱 및 `Bluetooth` 중계 수신을 구현해 서버 경기 명령(`COUNT`, `TIME`, 회전 트리거)과 액추에이터 완료 응답 간 상태를 동기화했습니다.
-
-<sub><b>Stack:</b> C · STM32 HAL · Arduino · UART · ESP-01 Wi-Fi (AT/TCP) · Bluetooth · I2C<br /><b>Platform:</b> STM32 · Arduino · Raspberry Pi · NVIDIA Jetson</sub>
+**Stack:** C · STM32 HAL · TIM PWM · EXTI · GPIO · DWT · Interlock FSM · CMake  
+**Hardware:** STM32F411 (NUCLEO-F411RE) · SG90 Servo (×2) · HC-SR04 (×4) · RGB LED (×2)
 
 <br />
 
-#### Other Projects
+### [Project-Mugunghwa — STM32 · Arduino 인터랙티브 IoT 제어 펌웨어](https://github.com/pjoong4/Project-Mugunghwa)
+> <samp>MCU Firmware · Wireless Comm · Multi-Board Control</samp> &nbsp;·&nbsp; <b>STM32 · Arduino 제어 펌웨어 담당 (2인 팀)</b>
 
-- **[Project-Battery](https://github.com/pjoong4/Project-Battery)** · On-Device Vision AI (폐건전지 4종 실시간 분류, 검증 mAP50 `0.773` / mAP50-95 `0.639`) · <sub>Python · YOLOv8 · OpenCV · PySide6</sub>
-- **진행 중인 프로젝트 *(완료 후 공개 예정)*** · 온디바이스 AI 및 로보틱스 연동 시스템 · <sub>STM32 · ROS 2 · Embedded Linux</sub>
+Raspberry Pi TCP 서버와 연동되는 인터랙티브 게임 시스템에서 현장 제어 보드(`stm32/game_controller`)와 원격 현황판(`arduino/game_controller`) 펌웨어를 구현했습니다.
 
-<br />
+- **STM32 현장 제어 & Software I2C 드라이버:** STM32F411 `TIM3` PWM(`PA6`) 인형 회전 서보 FSM(180°/0°, `SysTick` 1ms 스텝·직접 모드), `TIM1` PWM RGB LED 상태 표시, 하드웨어 RC 및 150ms SW 쿨다운/락 디바운싱 기반 시작·중지 버튼(`PB4`/`PB5`)을 구현하고, `PB8`/`PB9` GPIO Open-Drain Software I2C Bit-Banging 기반 16×2 LCD(`PCF8574`/`HD44780`) 드라이버를 직접 작성했습니다.
+- **Wi-Fi · Bluetooth 패킷 통신 동기화:** STM32 `ESP-01` Wi-Fi(`USART6`, 38400 bps) AT/TCP 클라이언트 통신·`+IPD` 패킷 파서·10초 주기 재접속 감시를 구현해 회전 명령과 완료 응답(`MOTOR@FRONT@OK` / `MOTOR@REAR@OK`)을 동기화했으며, Arduino `HC-06` Bluetooth(`SoftwareSerial`, 9600 bps) 수신 패킷(`COUNT`, `TIME`, `RESET`, `STOP`) 검증·`APPLIED` ACK 응답 및 원격 16×2 I2C LCD 표시를 구현했습니다.
 
-## Practice & Notes
+**Stack:** C · C++ (Arduino) · STM32 HAL · TIM PWM · UART · ESP-01 Wi-Fi (AT/TCP) · Bluetooth (HC-06) · Software I2C  
+**Hardware:** STM32F411 (NUCLEO-F411RE) · Arduino Uno · ESP-01 · HC-06 · SG90 Servo · 16×2 I2C LCD · RGB LED
 
-- **[LeetCode](https://github.com/pjoong4/LeetCode)** — C 언어 기반 자료구조 및 비트 연산(Bit Manipulation) 알고리즘 풀이 · <sub>C</sub>
-- **Practice-Firmware *(정리 후 공개 예정)*** — ARM Cortex-M 주변장치(GPIO · Timer · UART · Interrupt) 제어 실습 · <sub>C · STM32</sub>
+## Other Projects
 
-<br />
+- **[Project-Battery](https://github.com/pjoong4/Project-Battery)** *(2인 팀 · 데이터셋 · 모델 학습 담당)* — 폐건전지 4종(9V · AA · AAA · COIN) 학습 데이터셋 병합·클래스 통합 및 YOLOv8s 1~4차 반복 학습 구현 (`train-4` 검증 mAP50 0.744 / mAP50-95 0.639, 최고 mAP50 0.773) · <samp>Python · YOLOv8</samp>
+- **[care-robot](https://github.com/carebot-team/care-robot)** *(팀 프로젝트 진행 중 · 월드모델 RL · 3D Gazebo 시뮬레이션 담당)* — 60D STORM v2 + TD-MPC2 월드모델 강화학습 파이프라인·`SafetyShield`·ROS 2 정책 노드(`rl_training/`) 및 3D Gazebo Harmonic 가정집 시뮬레이션·C++ LiDAR/A\* 낙상 대응 노드(`gazebo_world/`) 구현 · <samp>Python · C++ · ROS 2 · Gazebo · PyTorch · ONNX</samp>
+
+## Practice
+
+- **[LeetCode](https://github.com/pjoong4/LeetCode)** — C 언어 기반 자료구조 · 비트 연산(Bit Manipulation) 알고리즘 풀이 (23문제: Easy 20 · Medium 3)
 
 ## Technical Stack
 
 - **Languages:** C · C++ · Python
-- **MCU & Hardware:** STM32 (F4 / Cortex-M) · Arduino · Raspberry Pi · HC-SR04 · Servo Motor · LCD
-- **Interfaces & Control:** UART (921600 bps) · I2C · I2S · SPI · Timer PWM · ADC · ESP-01 Wi-Fi · Bluetooth · FSM
-- **OS, Robotics & Tools:** Embedded Linux · ROS 2 · OpenCV · YOLOv8 · STM32CubeIDE · Git / GitHub · VS Code
+- **MCU & Hardware:** STM32 (F4 / Cortex-M4) · Arduino · SG90 Servo · HC-SR04 · 16×2 I2C LCD · RGB LED
+- **Interfaces & Control:** TIM PWM · EXTI · GPIO · UART · I2C (HW / SW Bit-Banging) · ESP-01 Wi-Fi (AT/TCP) · Bluetooth (HC-06) · FSM
+- **Robotics, AI & Tools:** ROS 2 (Jazzy) · Gazebo Harmonic · PyTorch · YOLOv8 · ONNX · STM32CubeIDE · CMake · Git / GitHub
 
 <br />
 
