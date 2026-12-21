@@ -45,30 +45,30 @@
 
     <!-- Left Editorial Identity -->
     <g transform="translate(38, 0)">
-      <rect x="0" y="44" width="38" height="3" rx="1.5" fill="url(#oscBarL)"/>
+      <rect x="0" y="42" width="42" height="3.5" rx="1.75" fill="url(#oscBarL)"/>
 
-      <text x="0" y="91" class="o-sans" font-size="35" font-weight="700" fill="#1F2328" letter-spacing="-0.8">
-        Jeonghwan Park<tspan dx="10" font-size="16.5" font-weight="500" fill="#57606A" letter-spacing="0">박정환</tspan>
+      <text x="0" y="90" class="o-sans" font-size="35" font-weight="700" fill="#1F2328" letter-spacing="-0.8">
+        Jeonghwan Park<tspan dx="10" font-size="17" font-weight="500" fill="#57606A" letter-spacing="0">박정환</tspan>
       </text>
 
-      <text x="0" y="123" class="o-sans" font-size="13.6" font-weight="400" fill="#424A53">
+      <text x="0" y="123" class="o-sans" font-size="14" font-weight="500" fill="#424A53">
         Embedded Firmware  ·  Hardware Control  ·  Comm Interfaces
       </text>
 
-      <text x="0" y="151" class="o-mono" font-size="11.8" font-weight="500" fill="#57606A">
+      <text x="0" y="152" class="o-mono" font-size="12.5" font-weight="500" fill="#57606A">
         C / C++  ·  STM32  ·  PWM  ·  EXTI  ·  UART  ·  I2C
       </text>
     </g>
 
     <!-- Right Minimalist Single-Scope Oscilloscope -->
     <g>
-      <!-- Whisper-Quiet Scope Header -->
-      <text x="532" y="28" class="o-mono" font-size="9.5" fill="#57606A">STM32 · SCOPE</text>
-      <g class="o-mono" font-size="9.5" text-anchor="start">
-        <circle cx="762" cy="24.5" r="2.6" fill="#0969DA"/>
-        <text x="769" y="28" fill="#57606A">PWM</text>
-        <circle cx="808" cy="24.5" r="2.6" fill="#0F766E"/>
-        <text x="815" y="28" fill="#57606A">SIGNAL</text>
+      <!-- Clear Scope Header -->
+      <text x="532" y="29" class="o-mono" font-size="11" font-weight="600" fill="#57606A">STM32 · SCOPE</text>
+      <g class="o-mono" font-size="11" font-weight="500" text-anchor="start">
+        <circle cx="748" cy="25" r="3" fill="#0969DA"/>
+        <text x="756" y="29" fill="#57606A">PWM</text>
+        <circle cx="804" cy="25" r="3" fill="#0F766E"/>
+        <text x="812" y="29" fill="#57606A">SIGNAL</text>
       </g>
 
       <!-- Clean Minimal Crosshair Reticle -->
@@ -90,18 +90,18 @@
         <g class="osc-glide">
           <path d="M 532 132 H 548 V 64 H 616 V 132 H 694 H 710 V 64 H 778 V 132 H 856 H 872 V 64 H 940 V 132 H 1018 L 1018 132 L 532 132 Z" fill="url(#oscPwmFillL)"/>
 
-          <path d="M 532 132 H 548 V 64 H 616 V 132 H 694 H 710 V 64 H 778 V 132 H 856 H 872 V 64 H 940 V 132 H 1018" fill="none" stroke="#0969DA" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M 532 132 H 548 V 64 H 616 V 132 H 694 H 710 V 64 H 778 V 132 H 856 H 872 V 64 H 940 V 132 H 1018" fill="none" stroke="#0969DA" stroke-width="1.9" stroke-linejoin="round"/>
 
           <path d="M 532 98
                    c 14.2 -15.5, 26.3 -28, 40.5 -28 c 14.2 0, 26.3 12.5, 40.5 28 c 14.2 15.5, 26.3 28, 40.5 28 c 14.2 0, 26.3 -12.5, 40.5 -28
                    c 14.2 -15.5, 26.3 -28, 40.5 -28 c 14.2 0, 26.3 12.5, 40.5 28 c 14.2 15.5, 26.3 28, 40.5 28 c 14.2 0, 26.3 -12.5, 40.5 -28
                    c 14.2 -15.5, 26.3 -28, 40.5 -28 c 14.2 0, 26.3 12.5, 40.5 28 c 14.2 15.5, 26.3 28, 40.5 28 c 14.2 0, 26.3 -12.5, 40.5 -28"
-                fill="none" stroke="#0F766E" stroke-width="1.65" stroke-opacity="0.85" stroke-linecap="round"/>
+                fill="none" stroke="#0F766E" stroke-width="1.8" stroke-opacity="0.88" stroke-linecap="round"/>
         </g>
       </g>
 
-      <!-- Whisper-Quiet Bottom Spec -->
-      <text x="856" y="176" text-anchor="end" class="o-mono" font-size="9.5" fill="#6E7781">Cortex-M4 · Real-Time</text>
+      <!-- Clear Bottom Spec -->
+      <text x="856" y="177" text-anchor="end" class="o-mono" font-size="11" font-weight="500" fill="#57606A">Cortex-M4 · Real-Time</text>
     </g>
   </g>
 
