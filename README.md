@@ -45,7 +45,7 @@
 | 프로젝트 | 요약 | 스택 |
 | :--- | :--- | :--- |
 | **[care-robot](https://github.com/carebot-team/care-robot)** *(팀 · 진행 중)* | TurtleBot3 Waffle 기반 돌봄 로봇 HW 통합 · STM32 펌웨어 및 ROS 2 / Gazebo 강화학습 검증 환경 구축 | `C/C++` `Python` `STM32` `ROS 2` `Gazebo` |
-| **[Project-Battery](https://github.com/pjoong4/Project-Battery)** *(2인 팀)* | 폐건전지 4종(9V · AA · AAA · COIN) 데이터셋 통합 및 YOLOv8s 분류 모델 반복 학습 (mAP50 0.773) | `Python` `YOLOv8` |
+| **[Project-Battery](https://github.com/pjoong4/Project-Battery)** *(2인 팀)* | 폐건전지 4종(9V · AA · AAA · COIN) 데이터셋 통합 및 YOLOv8s 분류 모델 반복 학습 (mAP50 0.744) | `Python` `YOLOv8` |
 | **[Project-BuckConverter](https://github.com/pjoong4/Project-BuckConverter)** *(개인)* | 150V → 100V 강압 DC-DC Buck 컨버터 제어기 설계 및 PSIM 스위칭 시뮬레이션 검증 | `MATLAB` `PSIM` |
 
 ## Practice
