@@ -56,10 +56,10 @@
 
 | 영역 | 기술 |
 | :--- | :--- |
-| **Languages** | C · C++ · Python · MATLAB |
-| **MCU** | STM32 (F4 / Cortex-M4) · Arduino · Raspberry Pi4 |
-| **Interfaces** | TIM PWM · EXTI · GPIO · UART · I2C (HW / SW Bit-Banging) · ESP-01 Wi-Fi (AT/TCP) · Bluetooth (HC-06) |
-| **Tools** | VSCode · STM32CubeMX · CMake · Git / GitHub · PuTTY |
+| **Languages** | <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge&logoColor=white" alt="MATLAB" /> |
+| **MCU** | <img src="https://img.shields.io/badge/STM32%20F4%20%2F%20Cortex--M4-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32 F4 / Cortex-M4" /> <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" /> <img src="https://img.shields.io/badge/Raspberry%20Pi%204-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi 4" /> |
+| **Interfaces** | <img src="https://img.shields.io/badge/TIM%20PWM-475569?style=for-the-badge&logoColor=white" alt="TIM PWM" /> <img src="https://img.shields.io/badge/EXTI-475569?style=for-the-badge&logoColor=white" alt="EXTI" /> <img src="https://img.shields.io/badge/GPIO-475569?style=for-the-badge&logoColor=white" alt="GPIO" /> <img src="https://img.shields.io/badge/UART-475569?style=for-the-badge&logoColor=white" alt="UART" /> <img src="https://img.shields.io/badge/I2C%20HW%20%2F%20SW%20Bit--Banging-475569?style=for-the-badge&logoColor=white" alt="I2C HW / SW Bit-Banging" /> <img src="https://img.shields.io/badge/ESP--01%20Wi--Fi%20AT%2FTCP-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP-01 Wi-Fi AT/TCP" /> <img src="https://img.shields.io/badge/Bluetooth%20HC--06-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="Bluetooth HC-06" /> |
+| **Tools** | <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logoColor=white" alt="VSCode" /> <img src="https://img.shields.io/badge/STM32CubeMX-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32CubeMX" /> <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/PuTTY-475569?style=for-the-badge&logoColor=white" alt="PuTTY" /> |
 
 ---
 
