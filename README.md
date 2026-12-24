@@ -59,7 +59,7 @@
 | **Languages** | <img src="./assets/stack/c.svg" height="22" alt="C" /> <img src="./assets/stack/cpp.svg" height="22" alt="C++" /> <img src="./assets/stack/python.svg" height="22" alt="Python" /> <img src="./assets/stack/matlab.svg" height="22" alt="MATLAB" /> |
 | **MCU** | <img src="./assets/stack/stm32-f4-cortex-m4.svg" height="22" alt="STM32 F4 / Cortex-M4" /> <img src="./assets/stack/arduino.svg" height="22" alt="Arduino" /> <img src="./assets/stack/raspberry-pi-4.svg" height="22" alt="Raspberry Pi 4" /> |
 | **Interfaces** | <img src="./assets/stack/tim-pwm.svg" height="22" alt="TIM PWM" /> <img src="./assets/stack/exti.svg" height="22" alt="EXTI" /> <img src="./assets/stack/gpio.svg" height="22" alt="GPIO" /> <img src="./assets/stack/uart.svg" height="22" alt="UART" /> <img src="./assets/stack/i2c.svg" height="22" alt="I2C" /> <img src="./assets/stack/wi-fi.svg" height="22" alt="Wi-Fi" /> <img src="./assets/stack/bluetooth.svg" height="22" alt="Bluetooth" /> |
-| **Tools** | <img src="./assets/stack/vscode.svg" height="22" alt="VSCode" /> <img src="./assets/stack/stm32cubemx.svg" height="22" alt="STM32CubeMX" /> <img src="./assets/stack/cmake.svg" height="22" alt="CMake" /> <img src="./assets/stack/git.svg" height="22" alt="Git" /> <img src="./assets/stack/github.svg" height="22" alt="GitHub" /> |
+| **Tools** | <img src="./assets/stack/ubuntu.svg" height="22" alt="Ubuntu" /> <img src="./assets/stack/vscode.svg" height="22" alt="VSCode" /> <img src="./assets/stack/stm32cubemx.svg" height="22" alt="STM32CubeMX" /> <img src="./assets/stack/cmake.svg" height="22" alt="CMake" /> <img src="./assets/stack/git.svg" height="22" alt="Git" /> <img src="./assets/stack/github.svg" height="22" alt="GitHub" /> |
 
 ---
 
